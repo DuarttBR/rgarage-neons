@@ -1,0 +1,115 @@
+# rgarage_neons — Installation on VRPeX
+
+---
+
+## 1. Dependencies
+
+Start these **before** `rgarage_neons` in `server.cfg`:
+
+- `vrp` (VRPeX)
+- `oxmysql`
+- `ox_lib` (notifications)
+
+```cfg
+ensure vrp
+ensure oxmysql
+ensure ox_lib
+ensure rgarage_neons
+```
+
+## 2. Database
+
+**Nothing to run.** The `rgarage_neons` table is created on first start, and older
+installs are migrated automatically. The `.sql` file in the resource is reference only.
+
+## 3. config.lua
+
+```lua
+Config.Framework = "vrpex"
+Config.Language  = "pt_br"     -- "en", "pt_br", "es"
+```
+
+## 4. fxmanifest.lua — required for VRPeX
+
+This line must be **uncommented** in `shared_scripts`:
+
+```lua
+'@vrp/lib/utils.lua'
+```
+
+Without it the bridge cannot reach vRP and the panel never opens.
+
+> **Linux is case sensitive.** Some builds ship `lib/Utils.lua` with a capital U. Check
+> the real filename in your `vrp/lib/` folder and match it exactly.
+
+## 5. Command and permissions
+
+```lua
+Config.Commands = {
+    enabled = true,
+    name    = "neons",      -- /neons
+    groups  = {}            -- empty = anyone can use
+}
+```
+
+On VRPeX the bridge tries `HasPermission`, `HasGroup`, `hasPermission` and `hasGroup`, so either a group or a permission name works:
+
+```lua
+groups = { ["Mechanic"] = 0, ["Admin"] = 0 }
+```
+
+Permission is validated **on the server**. An ACE `admin` always passes, whatever the
+framework.
+
+There is also a preset cycle key, default **O**, rebindable by the player in FiveM's
+own key settings. It walks preset 1 through 4 and then all off, without opening the menu.
+
+## 6. The item (optional)
+
+The panel can be opened by an inventory item instead of the command. Suggested name:
+`painelrgb`.
+
+Add `painelrgb` to your itemlist, and fire this from its use handler on the server:
+
+```lua
+TriggerClientEvent("rgarage_neons:useItem", source)
+```
+
+> The item itself is the restriction — it does **not** go through the group check. The
+> `groups` list only gates the command.
+
+## 7. Notifications
+
+```lua
+Config.Notify = {
+    enabled = true,
+    type    = "ryu",
+}
+```
+
+`"ryu"` fires `ryu_hud:notification`. Use `"ox_lib"` for ox_lib, or `"custom"` with your own `CustomFunction`.
+
+To plug your own in from another resource, at runtime:
+
+```lua
+exports['rgarage_neons']:Notify(function(nType, message, duration)
+    -- your notification here
+end)
+```
+
+---
+
+## Troubleshooting
+
+**The panel does not open**
+`Config.Framework` is not `"vrpex"`, or `@vrp/lib/utils.lua` is still commented in the fxmanifest. The panel also only opens from the **driver's seat**.
+
+**Permission always denied**
+The key in `groups` is not a real group or permission on your base. Case matters.
+
+**Settings are not saved**
+`oxmysql` has to start before the resource. The table is created automatically — check
+the server console on first start for the creation message.
+
+**The UI looks unstyled**
+The interface loads its fonts and icons from a CDN, so the client needs internet access.
