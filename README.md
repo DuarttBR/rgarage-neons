@@ -10,6 +10,10 @@ colours, free RGB picker, four saved presets per car and a one-key cycle between
 
 ---
 
+<p align="center">
+  <img src="images/panel.png" alt="Neons panel" width="420">
+</p>
+
 ## What it does
 
 A four-tab panel, opened from the driver's seat, where everything applies live and is
