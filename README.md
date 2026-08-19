@@ -79,7 +79,8 @@ always passes.
 
 ## Languages
 
-**English, Portuguese (BR) and Spanish** — 107 strings each, covering the panel, the
+**Ten languages** — English, Portuguese (BR), Spanish, French, German, Italian,
+Russian, Chinese, Japanese and Korean. 107 strings each, covering the panel, the
 18 animation names, the 13 xenon colours, tooltips and modals. `Locales.lua` and the
 UI language file both ship open.
 
