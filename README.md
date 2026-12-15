@@ -3,7 +3,7 @@
 Vehicle lighting panel for FiveM: neons with 18 animations, xenon headlights with 13
 colours, free RGB picker, four saved presets per car and a one-key cycle between them.
 
-**[▶ Buy on Tebex](TEBEX_LINK_HERE)** · **[📺 Video preview](VIDEO_LINK_HERE)**
+**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7506935)** · **[📺 Video preview](https://www.youtube.com/watch?v=gtb6VOhCyHs)**
 
 > This repository holds the **documentation only**. The resource itself is delivered
 > through Tebex.
