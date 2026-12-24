@@ -52,13 +52,15 @@ Other players see it all — neons, animations, RGB cycling and xenon are synced
 
 Four named slots per vehicle. Save, load, delete — and cycle through them with a
 **single key** (default `O`, rebindable in FiveM's own settings) without opening the
-menu at all.
+menu at all. The key is opt-in: each player switches it on in the Presets tab.
 
 ## Requirements
 
 - [`oxmysql`](https://github.com/overextended/oxmysql)
 - [`ox_lib`](https://github.com/overextended/ox_lib) for notifications — or plug in your
   own notify function and skip it
+- **OneSync** enabled on the server
+- **GTA game build 1604 or newer** (`sv_enforceGameBuild`)
 - Internet on the client: the UI loads its fonts and icons from a CDN
 
 The database table is **created automatically** on first start, and old installs are

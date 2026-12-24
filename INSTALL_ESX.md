@@ -19,6 +19,14 @@ ensure ox_lib
 ensure rgarage_neons
 ```
 
+The server also needs **OneSync** enabled and **GTA game build 1604 or newer**:
+
+```cfg
+set sv_enforceGameBuild 1604
+```
+
+A newer build than this one is fine: keep yours.
+
 ## 2. Database
 
 **Nothing to run.** The `rgarage_neons` table is created on first start, and older
@@ -63,6 +71,10 @@ framework.
 
 There is also a preset cycle key, default **O**, rebindable by the player in FiveM's
 own key settings. It walks preset 1 through 4 and then all off, without opening the menu.
+
+The key ships **off**. Each player turns it on in the panel (Presets tab), and the
+choice is remembered for that player. `Config.Hotkey.defaultEnabled = true` makes it
+start on; `Config.Hotkey.enabled = false` removes it, panel option included.
 
 ## 6. The item (optional)
 
