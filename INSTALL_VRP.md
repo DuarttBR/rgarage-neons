@@ -112,6 +112,17 @@ exports['rgarage_neons']:Notify(function(nType, message, duration)
 end)
 ```
 
+## 8. Panel size and camera
+
+```lua
+Config.Panel = {
+    Layout      = "wide",   -- "wide" (large, with the live car) | "compact"
+    AllowSwitch = true,     -- each player may switch between the two
+    AutoCamera  = true,     -- the camera comes on with the large panel
+}
+Config.Camera = { AutoRotate = true, RotateSpeed = 12.0, ResumeAfter = 3.0, Collision = true }
+```
+
 ---
 
 ## Troubleshooting

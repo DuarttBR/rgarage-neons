@@ -3,7 +3,7 @@
 Vehicle lighting panel for FiveM: neons with 18 animations, xenon headlights with 13
 colours, free RGB picker, four saved presets per car and a one-key cycle between them.
 
-**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7506935)** · **[📺 Video preview](https://www.youtube.com/watch?v=gtb6VOhCyHs)**
+**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7506935)** · **[📺 Video](https://www.youtube.com/watch?v=gtb6VOhCyHs)** · **[💬 Discord](https://discord.gg/WutjUKnpsa)** · **[🌐 Website](https://ryugarage.com)**
 
 > This repository holds the **documentation only**. The resource itself is delivered
 > through Tebex.
@@ -11,7 +11,19 @@ colours, free RGB picker, four saved presets per car and a one-key cycle between
 ---
 
 <p align="center">
-  <img src="images/panel.png" alt="Neons panel" width="420">
+  <img src="images/cover.jpg" alt="Neon System" width="900">
+</p>
+
+## Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=gtb6VOhCyHs"><img src="images/video.jpg" alt="Watch the Neon System video" width="900"></a>
+</p>
+
+## The panel
+
+<p align="center">
+  <img src="images/panel.jpg" alt="Neons panel" width="900">
 </p>
 
 ## What it does
@@ -22,6 +34,12 @@ saved per plate. Park the car, come back tomorrow, it is exactly how you left it
 Other players see it all — neons, animations, RGB cycling and xenon are synced.
 
 ## Features
+
+### Two panel sizes
+- **Large panel** (default): a live car seen from above. Click a side to switch that neon on or
+  off, drag the colour and watch the animation before you use it
+- **Compact panel**: the small one in the corner. The player swaps with one button, and
+  `Config.Panel` sets the default
 
 ### Neons
 
@@ -45,7 +63,8 @@ Other players see it all — neons, animations, RGB cycling and xenon are synced
 
 - **Keep on when you leave** — the light show stays running on the parked car
 - Interior light, left and right indicators, and four-way hazards
-- **Orbital camera** built into the panel, so the player sees the result while editing
+- **Showroom camera**: circles the car by itself, never goes through walls, and hands over the
+  moment the player moves it
 - Draggable panel, unsaved-changes warning, confirmation modals
 
 ### Presets
@@ -82,7 +101,7 @@ always passes.
 ## Languages
 
 **Ten languages** — English, Portuguese (BR), Spanish, French, German, Italian,
-Russian, Chinese, Japanese and Korean. 107 strings each, covering the panel, the
+Russian, Chinese, Japanese and Korean. They cover the panel, the
 18 animation names, the 13 xenon colours, tooltips and modals. `Locales.lua` and the
 UI language file both ship open.
 
